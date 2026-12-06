@@ -7,6 +7,8 @@ icon: image-circle-check
 
 **Start here:** [FRCDesign: Rotating joints](https://frcdesign.org/learning-course/stage2/2b/assembly/) · [Onshape: Revolute mate](https://cad.onshape.com/help/Content/Assembly/revolute_mate.htm) · [Suppress parts](https://cad.onshape.com/help/Content/Assembly/instances_list.htm).
 
+<figure><img src="../.gitbook/assets/cart-fold.gif" alt="The cart seen from the side has its top rails taken off, its two lower pivots turned yellow, and then the rear and front portals each swing in on their pivot until they lie flat over the base."><figcaption><p>Suppress what lifts off, change the two pivot mates from Fastened to Revolute, then fold each portal in and watch for anything that hits.</p></figcaption></figure>
+
 * Duplicate assembly tab → `Cart - fold check`.
 * Suppress side rails, robot ladder, handle, keeper, removable equipment, their retention pins, and upright lock pins.
 * Edit the two portal pivot mates: **Fastened → Revolute**. One Revolute per rigid portal; lower pivot axes aligned.
